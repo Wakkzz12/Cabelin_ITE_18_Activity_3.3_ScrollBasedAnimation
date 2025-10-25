@@ -1,0 +1,18 @@
+{
+  "name": "activity-3.3-scroll",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.171.0",
+    "lil-gui": "^0.19.2",
+    "gsap": "^3.12.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}
